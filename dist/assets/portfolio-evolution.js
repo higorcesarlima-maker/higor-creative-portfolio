@@ -95,7 +95,65 @@ if (savedLanguage !== 'pt' && savedLanguage !== 'en' &&
 }
 
 })();
-(()=>{const section=document.querySelector('.brand-strip');const button=section.querySelector('.brand-motion');button?.addEventListener('click',()=>{const paused=section.classList.toggle('is-paused');button.setAttribute('aria-pressed',String(paused));button.textContent=document.documentElement.lang==='pt-BR'?(paused?'Retomar logos':'Pausar logos'):(paused?'Resume logos':'Pause logos')})})();
+(() => {
+  const section = document.querySelector('.brand-strip');
+  const viewport = section.querySelector('.brand-window');
+  const track = viewport.querySelector('.brand-track');
+  const group = track.querySelector('.brand-group');
+  const button = section.querySelector('.brand-motion');
+  let pointerId = null;
+  let lastX = 0;
+
+  button?.addEventListener('click', () => {
+    const paused = section.classList.toggle('is-paused');
+    button.setAttribute('aria-pressed', String(paused));
+    button.textContent = document.documentElement.lang === 'pt-BR'
+      ? (paused ? 'Retomar logos' : 'Pausar logos')
+      : (paused ? 'Resume logos' : 'Pause logos');
+  });
+
+  function moveBy(pixels) {
+    const animation = track.getAnimations().find(item => item.animationName === 'brands-drift');
+    if (!animation) {
+      viewport.scrollLeft += pixels;
+      return;
+    }
+    const duration = animation.effect.getComputedTiming().duration;
+    const time = (animation.currentTime ?? 0) + pixels * duration / group.offsetWidth;
+    animation.currentTime = ((time % duration) + duration) % duration;
+  }
+
+  viewport.addEventListener('pointerdown', event => {
+    if (pointerId !== null || !event.isPrimary || event.button !== 0) return;
+    event.preventDefault();
+    pointerId = event.pointerId;
+    lastX = event.clientX;
+    viewport.classList.add('is-dragging');
+    viewport.setPointerCapture(pointerId);
+  });
+
+  viewport.addEventListener('pointermove', event => {
+    if (event.pointerId !== pointerId) return;
+    moveBy(lastX - event.clientX);
+    lastX = event.clientX;
+  });
+
+  function endDrag(event) {
+    if (event.pointerId !== pointerId) return;
+    pointerId = null;
+    viewport.classList.remove('is-dragging');
+  }
+
+  viewport.addEventListener('pointerup', endDrag);
+  viewport.addEventListener('pointercancel', endDrag);
+  viewport.addEventListener('lostpointercapture', endDrag);
+  viewport.addEventListener('dragstart', event => event.preventDefault());
+  viewport.addEventListener('keydown', event => {
+    if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+    event.preventDefault();
+    moveBy(event.key === 'ArrowRight' ? 220 : -220);
+  });
+})();
 (()=>{
 const video=document.querySelector('.flora-cover-video');const toggle=document.querySelector('.flora-video-toggle');video.muted=true;video.defaultMuted=true;video.playsInline=true;video.loop=true;
 video.poster=pictures[media['assets/framer/f1d2a82fedae5f9f24f8.png.webp']];
