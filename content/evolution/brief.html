@@ -1,0 +1,45 @@
+<section class="project-brief" aria-labelledby="brief-title">
+  <header>
+    <p class="small">PROJECT BRIEF / 01–04</p>
+    <h3 id="brief-title">Let’s shape your project.</h3>
+    <p>Four quick steps to start the conversation.</p>
+    <progress value="1" max="4" aria-label="Brief progress"></progress>
+    <p class="brief-step-count" aria-live="polite">01 / 04</p>
+  </header>
+  <form class="brief-form" action="https://wa.me/5534992199212" method="get">
+    <fieldset>
+      <legend tabindex="-1">What are you looking for?</legend>
+      <div class="brief-choices">
+        <label><input type="radio" name="project" value="Brand strategy and identity" required><span>Brand strategy and identity</span></label>
+        <label><input type="radio" name="project" value="Campaign or art direction"><span>Campaign or art direction</span></label>
+        <label><input type="radio" name="project" value="Website or UI/UX"><span>Website or UI/UX</span></label>
+        <label><input type="radio" name="project" value="Creative partner"><span>Creative partner</span></label>
+        <label><input type="radio" name="project" value="Something else"><span>Something else</span></label>
+      </div>
+    </fieldset>
+    <fieldset hidden disabled>
+      <legend tabindex="-1">What problem do you want to solve?</legend>
+      <textarea name="problem" rows="4" maxlength="1000" aria-label="Describe your challenge" required></textarea>
+    </fieldset>
+    <fieldset hidden disabled>
+      <legend tabindex="-1">What budget are you considering?</legend>
+      <div class="brief-choices">
+        <label><input type="radio" name="budget" value="Up to R$ 5,000" required><span>Up to R$ 5,000</span></label>
+        <label><input type="radio" name="budget" value="R$ 5,000–15,000"><span>R$ 5,000–15,000</span></label>
+        <label><input type="radio" name="budget" value="Over R$ 15,000"><span>Over R$ 15,000</span></label>
+        <label><input type="radio" name="budget" value="Still defining"><span>Still defining</span></label>
+      </div>
+    </fieldset>
+    <fieldset hidden disabled>
+      <legend tabindex="-1">Review your brief</legend>
+      <label class="brief-message-label">Message for WhatsApp
+        <textarea name="text" rows="6" maxlength="1600" required></textarea>
+      </label>
+    </fieldset>
+    <div class="brief-actions">
+      <button type="button" data-brief-back hidden>Back</button>
+      <button type="button" data-brief-next>Continue →</button>
+      <button type="submit" data-brief-send hidden>Open WhatsApp ↗</button>
+    </div>
+  </form>
+</section>

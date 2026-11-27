@@ -1,0 +1,224 @@
+{
+  "assets/centro-oeste-cover.png": {
+    "src": "assets/optimized/e017ac56891a-960.webp",
+    "srcset": "assets/optimized/e017ac56891a-480.webp 480w, assets/optimized/e017ac56891a-960.webp 960w, assets/optimized/e017ac56891a-1440.webp 1440w",
+    "width": 2048,
+    "height": 1143
+  },
+  "assets/curated/german-33.png": {
+    "src": "assets/optimized/c906064df548-960.webp",
+    "srcset": "assets/optimized/c906064df548-480.webp 480w, assets/optimized/c906064df548-960.webp 960w, assets/optimized/c906064df548-1440.webp 1440w",
+    "width": 1920,
+    "height": 1080
+  },
+  "assets/curated/inttegra.jpg": {
+    "src": "assets/optimized/125915f1d218-404.webp",
+    "srcset": "assets/optimized/125915f1d218-404.webp 404w",
+    "width": 404,
+    "height": 316
+  },
+  "assets/curated/nectar-uiux.jpg": {
+    "src": "assets/optimized/51709a93894f-404.webp",
+    "srcset": "assets/optimized/51709a93894f-404.webp 404w",
+    "width": 404,
+    "height": 316
+  },
+  "assets/curated/winner-circle.png": {
+    "src": "assets/optimized/6a85cedef110-404.webp",
+    "srcset": "assets/optimized/6a85cedef110-404.webp 404w",
+    "width": 404,
+    "height": 316
+  },
+  "assets/evolution/16a89d1c5508befe04.jpg": {
+    "src": "assets/optimized/491211c4ec09-404.webp",
+    "srcset": "assets/optimized/491211c4ec09-404.webp 404w",
+    "width": 404,
+    "height": 316
+  },
+  "assets/evolution/1bbddae58e07cc50d4.jpg": {
+    "src": "assets/optimized/5e96b019d829-404.webp",
+    "srcset": "assets/optimized/5e96b019d829-404.webp 404w",
+    "width": 404,
+    "height": 316
+  },
+  "assets/evolution/2559320b9efbe0278d.jpg": {
+    "src": "assets/optimized/265ea86675dd-404.webp",
+    "srcset": "assets/optimized/265ea86675dd-404.webp 404w",
+    "width": 404,
+    "height": 316
+  },
+  "assets/evolution/2682d69b0488c383c2.jpg": {
+    "src": "assets/optimized/d894862c237a-800.webp",
+    "srcset": "assets/optimized/d894862c237a-480.webp 480w, assets/optimized/d894862c237a-800.webp 800w",
+    "width": 800,
+    "height": 450
+  },
+  "assets/evolution/27790f8b876476669d.jpg": {
+    "src": "assets/optimized/2b1122af7283-404.webp",
+    "srcset": "assets/optimized/2b1122af7283-404.webp 404w",
+    "width": 404,
+    "height": 316
+  },
+  "assets/evolution/2db02fc0bdc75277a0.jpg": {
+    "src": "assets/optimized/58173c870ebb-960.webp",
+    "srcset": "assets/optimized/58173c870ebb-480.webp 480w, assets/optimized/58173c870ebb-960.webp 960w, assets/optimized/58173c870ebb-1400.webp 1400w",
+    "width": 1400,
+    "height": 933
+  },
+  "assets/evolution/3371c88c4a54178fd3.jpg": {
+    "src": "assets/optimized/b1ae00389fbe-404.webp",
+    "srcset": "assets/optimized/b1ae00389fbe-404.webp 404w",
+    "width": 404,
+    "height": 316
+  },
+  "assets/evolution/444c63c067dbe6c79c.jpg": {
+    "src": "assets/optimized/a1282f44cb92-960.webp",
+    "srcset": "assets/optimized/a1282f44cb92-480.webp 480w, assets/optimized/a1282f44cb92-960.webp 960w, assets/optimized/a1282f44cb92-1181.webp 1181w",
+    "width": 1181,
+    "height": 1200
+  },
+  "assets/evolution/55d87a1d0b2efc1006.jpg": {
+    "src": "assets/optimized/2ccac352100f-800.webp",
+    "srcset": "assets/optimized/2ccac352100f-480.webp 480w, assets/optimized/2ccac352100f-800.webp 800w",
+    "width": 800,
+    "height": 356
+  },
+  "assets/evolution/6f56042d5cf4f54211.jpg": {
+    "src": "assets/optimized/c136d978cb4f-957.webp",
+    "srcset": "assets/optimized/c136d978cb4f-480.webp 480w, assets/optimized/c136d978cb4f-957.webp 957w",
+    "width": 957,
+    "height": 1200
+  },
+  "assets/evolution/71b1a530b3d2be2225.jpg": {
+    "src": "assets/optimized/74402d6044c2-404.webp",
+    "srcset": "assets/optimized/74402d6044c2-404.webp 404w",
+    "width": 404,
+    "height": 316
+  },
+  "assets/evolution/8736769f0a8b4c7549.png": {
+    "src": "assets/optimized/af3958d7ac4f-135.webp",
+    "srcset": "assets/optimized/af3958d7ac4f-135.webp 135w",
+    "width": 135,
+    "height": 76
+  },
+  "assets/evolution/8e4a6a19cd65536d7c.jpg": {
+    "src": "assets/optimized/3253f3aa36ad-957.webp",
+    "srcset": "assets/optimized/3253f3aa36ad-480.webp 480w, assets/optimized/3253f3aa36ad-957.webp 957w",
+    "width": 957,
+    "height": 1200
+  },
+  "assets/evolution/92670dab1fd6921a9f.jpg": {
+    "src": "assets/optimized/b3fc6cf527b0-960.webp",
+    "srcset": "assets/optimized/b3fc6cf527b0-480.webp 480w, assets/optimized/b3fc6cf527b0-960.webp 960w, assets/optimized/b3fc6cf527b0-1120.webp 1120w",
+    "width": 1120,
+    "height": 1400
+  },
+  "assets/evolution/9739d0af019a9cb44e.jpg": {
+    "src": "assets/optimized/adced400a61e-959.webp",
+    "srcset": "assets/optimized/adced400a61e-480.webp 480w, assets/optimized/adced400a61e-959.webp 959w, assets/optimized/adced400a61e-1200.webp 1200w",
+    "width": 1200,
+    "height": 788
+  },
+  "assets/evolution/9cedf9ddbf67ea0098.jpg": {
+    "src": "assets/optimized/5e6e22dfaedb-404.webp",
+    "srcset": "assets/optimized/5e6e22dfaedb-404.webp 404w",
+    "width": 404,
+    "height": 316
+  },
+  "assets/evolution/9d2fd393382ab39aeb.jpg": {
+    "src": "assets/optimized/ca085b396fcc-800.webp",
+    "srcset": "assets/optimized/ca085b396fcc-480.webp 480w, assets/optimized/ca085b396fcc-800.webp 800w",
+    "width": 800,
+    "height": 450
+  },
+  "assets/evolution/b2335e98bb0bbc7628.jpg": {
+    "src": "assets/optimized/5a97b627d8d0-960.webp",
+    "srcset": "assets/optimized/5a97b627d8d0-480.webp 480w, assets/optimized/5a97b627d8d0-960.webp 960w, assets/optimized/5a97b627d8d0-1120.webp 1120w",
+    "width": 1120,
+    "height": 1400
+  },
+  "assets/evolution/c29228fb775fabd31e.jpg": {
+    "src": "assets/optimized/adddd1150379-800.webp",
+    "srcset": "assets/optimized/adddd1150379-480.webp 480w, assets/optimized/adddd1150379-800.webp 800w",
+    "width": 800,
+    "height": 200
+  },
+  "assets/evolution/c3ce73e88e03219345.jpg": {
+    "src": "assets/optimized/fd98f459ef32-900.webp",
+    "srcset": "assets/optimized/fd98f459ef32-480.webp 480w, assets/optimized/fd98f459ef32-900.webp 900w",
+    "width": 900,
+    "height": 1200
+  },
+  "assets/evolution/cfbb08ba75326cdffb.jpg": {
+    "src": "assets/optimized/ebd086a15afe-960.webp",
+    "srcset": "assets/optimized/ebd086a15afe-480.webp 480w, assets/optimized/ebd086a15afe-960.webp 960w, assets/optimized/ebd086a15afe-1400.webp 1400w",
+    "width": 1400,
+    "height": 933
+  },
+  "assets/evolution/db160760e3d398af2b.jpg": {
+    "src": "assets/optimized/fb11819ef282-404.webp",
+    "srcset": "assets/optimized/fb11819ef282-404.webp 404w",
+    "width": 404,
+    "height": 316
+  },
+  "assets/framer/402e5cb804d38f814e62.jpg": {
+    "src": "assets/optimized/396aa45db5d0-960.webp",
+    "srcset": "assets/optimized/396aa45db5d0-480.webp 480w, assets/optimized/396aa45db5d0-960.webp 960w, assets/optimized/396aa45db5d0-1440.webp 1440w",
+    "width": 1920,
+    "height": 1920
+  },
+  "assets/framer/4401f5834f46b4cb5886.webp": {
+    "src": "assets/optimized/3b062597fdc4-960.webp",
+    "srcset": "assets/optimized/3b062597fdc4-480.webp 480w, assets/optimized/3b062597fdc4-960.webp 960w, assets/optimized/3b062597fdc4-1440.webp 1440w",
+    "width": 3840,
+    "height": 2165
+  },
+  "assets/framer/dfd2bb09a6401fd28d27.png": {
+    "src": "assets/optimized/dc8cc9b526c9-960.webp",
+    "srcset": "assets/optimized/dc8cc9b526c9-479.webp 479w, assets/optimized/dc8cc9b526c9-960.webp 960w, assets/optimized/dc8cc9b526c9-1440.webp 1440w",
+    "width": 4320,
+    "height": 1920
+  },
+  "assets/framer/e79597fc1fbf66c30a15.jpg": {
+    "src": "assets/optimized/9e1487224c2b-960.webp",
+    "srcset": "assets/optimized/9e1487224c2b-480.webp 480w, assets/optimized/9e1487224c2b-960.webp 960w, assets/optimized/9e1487224c2b-1440.webp 1440w",
+    "width": 4507,
+    "height": 2535
+  },
+  "assets/framer/f0285b8e293f5ae49929.webp": {
+    "src": "assets/optimized/64f37c4395e0-959.webp",
+    "srcset": "assets/optimized/64f37c4395e0-480.webp 480w, assets/optimized/64f37c4395e0-959.webp 959w, assets/optimized/64f37c4395e0-1400.webp 1400w",
+    "width": 1400,
+    "height": 788
+  },
+  "assets/framer/f1d2a82fedae5f9f24f8.png": {
+    "src": "assets/optimized/2bdd85e5c062-960.webp",
+    "srcset": "assets/optimized/2bdd85e5c062-480.webp 480w, assets/optimized/2bdd85e5c062-960.webp 960w, assets/optimized/2bdd85e5c062-1440.webp 1440w",
+    "width": 1920,
+    "height": 700
+  },
+  "assets/higor-about.jpg": {
+    "src": "assets/optimized/7742141b001b-900.webp",
+    "srcset": "assets/optimized/7742141b001b-480.webp 480w, assets/optimized/7742141b001b-900.webp 900w",
+    "width": 900,
+    "height": 656
+  },
+  "assets/imported/0e40e4d924a9568341.png": {
+    "src": "assets/optimized/423d7180463c-404.webp",
+    "srcset": "assets/optimized/423d7180463c-404.webp 404w",
+    "width": 404,
+    "height": 316
+  },
+  "assets/imported/1205564dadf4df4d8e.jpg": {
+    "src": "assets/optimized/a0344e8cdcd0-404.webp",
+    "srcset": "assets/optimized/a0344e8cdcd0-404.webp 404w",
+    "width": 404,
+    "height": 316
+  },
+  "assets/imported/d42fc2be2ce013463c.png": {
+    "src": "assets/optimized/f61d8a3fb0e8-404.webp",
+    "srcset": "assets/optimized/f61d8a3fb0e8-404.webp 404w",
+    "width": 404,
+    "height": 316
+  }
+}

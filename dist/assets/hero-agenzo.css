@@ -1,0 +1,49 @@
+/* Isolated Agenzo composition study. */
+@font-face{font-family:Geist;src:url('geist-original.woff2') format('woff2');font-display:swap}
+.page-home .site-header{position:absolute;top:0;background:transparent;border:0;backdrop-filter:none;padding-inline:32px}
+.page-home .site-nav{margin-left:auto;margin-right:30px}
+.page-home .site-menu-button{display:inline-flex;background:#1115;backdrop-filter:blur(14px)}
+.hero-agenzo{min-height:680px;height:100svh;background:#171918;isolation:isolate}
+.hero-agenzo .hero-film{z-index:-3}.hero-agenzo .hero-film video{object-position:center}
+.agenzo-shade{position:absolute;inset:0;z-index:-2;background:linear-gradient(180deg,#05060565,transparent 32%,#050605b8),linear-gradient(90deg,#05060570,transparent 80%)}
+.agenzo-content{min-height:680px;height:100%;padding:clamp(130px,19vh,220px) 32px 45px;display:flex;flex-direction:column;position:relative}
+.agenzo-title{position:relative;z-index:2}.agenzo-title h1{font-size:clamp(75px,12.9vw,250px);font-weight:600;letter-spacing:-.085em;line-height:.96;margin:0;white-space:nowrap}
+.agenzo-title sup{font-size:.23em;vertical-align:top;display:inline-block;padding-top:.14em;margin-left:.15em;letter-spacing:-.04em}
+.agenzo-title>p{font-size:clamp(11px,1.2vw,18px);font-weight:600;letter-spacing:-.025em;display:flex;align-items:center;gap:12px;margin:28px 0 0}.agenzo-title>p>span{height:2px;width:34px;background:#f2441d}
+.agenzo-signature{position:absolute;right:4%;top:32%;width:min(38vw,560px);height:auto;opacity:.86;filter:drop-shadow(0 35px 60px #0008);pointer-events:none;animation:agenzo-drift 10s ease-in-out infinite;z-index:0}
+.agenzo-bottom{margin-top:auto;padding-top:100px;display:flex;justify-content:space-between;align-items:flex-end;gap:32px;z-index:2}.agenzo-intro{max-width:420px}.agenzo-intro>p{font-size:clamp(16px,1.4vw,21px);line-height:1.4;letter-spacing:-.035em;margin:0 0 45px;color:#f5f4f0;text-wrap:pretty}.agenzo-intro>p>span{display:inline-block;margin-right:28px;color:#f2441d}
+.agenzo-actions{display:flex;gap:12px;flex-wrap:wrap}.agenzo-actions a{min-height:54px;padding:7px 9px 7px 21px;border-radius:99px;display:inline-flex;gap:22px;align-items:center;font-size:14px;font-weight:550;transition:transform .25s,background .25s}.agenzo-actions a:hover{transform:translateY(-4px)}.agenzo-work{border:1px solid #ffffff60;background:#ffffff09;backdrop-filter:blur(12px)}.agenzo-actions a>span{width:36px;height:36px;display:grid;place-items:center;font-size:22px}.agenzo-contact{background:#f2f1ee;color:#161616}.agenzo-contact>span{background:#f2441d;color:white;border-radius:50%}
+.agenzo-scroll{font-size:10px;letter-spacing:.12em;display:flex;align-items:center;gap:22px;margin-bottom:12px}.agenzo-scroll>span{font-size:25px;color:#f2441d}.hero-agenzo .motion-toggle{bottom:115px;right:32px;z-index:3}
+@keyframes agenzo-drift{0%,100%{transform:translateY(-8px) rotate(-7deg)}50%{transform:translateY(10px) rotate(3deg)}}
+.hero-agenzo.motion-paused .agenzo-signature{animation-play-state:paused}
+@media(min-width:1800px){.agenzo-content{padding-inline:4vw}.page-home .site-header{padding-inline:4vw}}
+@media(max-width:760px){.page-home .site-header{padding-inline:22px}.page-home .site-nav{display:none}.hero-agenzo,.agenzo-content{height:100svh;min-height:780px}.agenzo-content{padding:145px 22px 28px}.agenzo-title h1{font-size:12.5vw;letter-spacing:-.075em}.agenzo-title>p{font-size:10px;margin-top:20px}.agenzo-signature{width:65vw;max-width:340px;top:29%;right:-4%}.agenzo-bottom{padding-top:240px;display:block}.agenzo-intro{max-width:350px}.agenzo-intro>p{font-size:17px;margin-bottom:28px}.agenzo-actions{gap:8px}.agenzo-actions a{font-size:12px;padding-left:16px;gap:10px;min-height:50px}.agenzo-scroll{margin-top:35px;justify-content:space-between;width:100%}.hero-agenzo .motion-toggle{bottom:auto;top:85px;right:22px;font-size:10px}}
+@media(prefers-reduced-motion:reduce){.agenzo-signature{animation:none}.agenzo-actions a{transition:none}}
+/* Original reference video, staggered entrance and continuous project strip. */
+.hero-agenzo{height:auto;min-height:100svh;background:#080808}
+.agenzo-content{height:max(740px,87svh);min-height:740px;padding-bottom:65px}
+.hero-agenzo .hero-film{animation:agenzo-film-in 1.8s cubic-bezier(.16,1,.3,1) both}
+.agenzo-shade{background:rgba(0,0,0,.7)}
+.agenzo-title h1{animation:agenzo-enter 1.3s .25s cubic-bezier(.16,1,.3,1) both}
+.agenzo-title>p{animation:agenzo-enter 1.15s .45s cubic-bezier(.16,1,.3,1) both}
+.agenzo-intro>p{animation:agenzo-enter 1.1s .65s cubic-bezier(.16,1,.3,1) both}
+.agenzo-actions{animation:agenzo-enter 1.1s .8s cubic-bezier(.16,1,.3,1) both}
+.page-home .site-header{animation:agenzo-enter 1s .2s cubic-bezier(.16,1,.3,1) both}
+.hero-agenzo .motion-toggle{bottom:245px;right:32px}
+.agenzo-carousel{position:relative;overflow:hidden;width:100%;padding:0 0 28px;animation:agenzo-enter 1.2s 1s cubic-bezier(.16,1,.3,1) both;mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.agenzo-track{display:flex;width:max-content;animation:agenzo-marquee 42s linear infinite}
+.agenzo-slide-group{display:flex;gap:12px;padding-right:12px}
+.agenzo-slide{display:block;position:relative;width:321px;height:200px;border-radius:24px;overflow:hidden;background:#222;isolation:isolate}
+.agenzo-slide img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.agenzo-slide>span{position:absolute;inset:auto 0 0;padding:30px 18px 15px;background:linear-gradient(transparent,#000c);font-size:12px;display:flex;justify-content:space-between;gap:12px;color:#fff}
+.agenzo-slide:hover img{transform:scale(1.05)}
+.agenzo-carousel:hover .agenzo-track,.agenzo-carousel:focus-within .agenzo-track,.motion-paused .agenzo-track{animation-play-state:paused}
+.motion-paused .hero-film{animation-play-state:paused}
+@keyframes agenzo-enter{from{opacity:0;transform:translateY(65px);filter:blur(8px)}to{opacity:1;transform:none;filter:blur(0)}}
+@keyframes agenzo-film-in{from{transform:scale(1.12);filter:brightness(.4)}to{transform:scale(1);filter:brightness(1)}}
+@keyframes agenzo-marquee{to{transform:translateX(-50%)}}
+@media(max-width:760px){.agenzo-content{height:max(680px,83svh);min-height:680px;padding-top:150px;padding-bottom:45px}.agenzo-bottom{padding-top:100px}.agenzo-slide{width:260px;height:162px;border-radius:18px}.hero-agenzo .motion-toggle{top:85px;bottom:auto;right:22px}.agenzo-carousel{padding-bottom:22px}.agenzo-intro{max-width:360px}}
+@media(prefers-reduced-motion:reduce){.hero-agenzo .hero-film{background:url('agenzo-abstract-poster.png') center/cover}.agenzo-track{animation:none}.agenzo-carousel{overflow-x:auto;mask-image:none}.agenzo-slide-group[inert]{display:none}.hero-agenzo .hero-film,.agenzo-title h1,.agenzo-title>p,.agenzo-intro>p,.agenzo-actions,.agenzo-carousel,.page-home .site-header{animation:none;opacity:1;transform:none;filter:none}}
+
+
+

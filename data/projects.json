@@ -1,0 +1,496 @@
+[
+  {
+    "slug": "rebranding-centro-oeste",
+    "title": "Rebranding Centro Oeste",
+    "description": "Brand strategy, identity, and art direction for a new chapter of communication.",
+    "expertise": "Brand Identity · Art Direction",
+    "year": "2025",
+    "category": "Branding",
+    "category_key": "branding",
+    "featured": true,
+    "case_study": true,
+    "tags": [
+      "uiux"
+    ]
+  },
+  {
+    "slug": "flora-fruto",
+    "title": "Flora & Fruto",
+    "description": "Exploring visual language and generative imagery to build a product universe.",
+    "expertise": "Creative Concept · Generative AI",
+    "year": "2026",
+    "category": "AI & Digital",
+    "category_key": "digital",
+    "featured": true,
+    "case_study": true,
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "slug": "fragma-studio",
+    "title": "Fragma Studio",
+    "description": "A visual identity system uniting strategic thinking and contemporary expression.",
+    "expertise": "Brand Strategy · Visual Identity",
+    "year": "2026",
+    "category": "Branding",
+    "category_key": "branding",
+    "featured": true,
+    "case_study": true,
+    "tags": []
+  },
+  {
+    "slug": "caramuru-girassol",
+    "title": "Caramuru Girassol",
+    "description": "A visual reinterpretation of the brand, building a consistent identity.",
+    "expertise": "Branding · Visual Identity",
+    "year": "2024",
+    "category": "Branding",
+    "category_key": "branding",
+    "featured": true,
+    "case_study": true,
+    "tags": []
+  },
+  {
+    "slug": "6th-grain",
+    "title": "6th Grain",
+    "description": "A brand language for the agribusiness sector.",
+    "expertise": "Brand Identity",
+    "year": "—",
+    "category": "Branding",
+    "category_key": "branding",
+    "featured": true,
+    "case_study": true,
+    "tags": []
+  },
+  {
+    "slug": "mystic-summer",
+    "title": "Mystic — Summer Campaign",
+    "description": "Art direction and a visual world for the campaign.",
+    "expertise": "Campaign · Art Direction",
+    "year": "—",
+    "category": "Campaigns",
+    "category_key": "campaigns",
+    "featured": false,
+    "case_study": true,
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "slug": "brand-german",
+    "title": "Brand German",
+    "description": "A contemporary identity for a hospitality brand.",
+    "expertise": "Brand Identity",
+    "year": "—",
+    "category": "Branding",
+    "category_key": "branding",
+    "featured": true,
+    "case_study": true,
+    "tags": []
+  },
+  {
+    "slug": "kebab-gourmet",
+    "title": "Kebab Gourmet",
+    "description": "Rebranding and the development of a visual language.",
+    "expertise": "Rebranding",
+    "year": "—",
+    "category": "Branding",
+    "category_key": "branding",
+    "featured": false,
+    "case_study": true,
+    "tags": []
+  },
+  {
+    "slug": "olivagro",
+    "title": "Olivagro",
+    "description": "Strategy and visual identity for agribusiness.",
+    "expertise": "Branding",
+    "year": "—",
+    "category": "Branding",
+    "category_key": "branding",
+    "featured": false,
+    "case_study": true,
+    "tags": []
+  },
+  {
+    "slug": "key-visuals",
+    "title": "Key Visuals",
+    "description": "A selection of visual explorations and art direction work.",
+    "expertise": "Creative Direction · Campaigns",
+    "year": "—",
+    "category": "Campaigns",
+    "category_key": "campaigns",
+    "featured": false,
+    "case_study": true,
+    "tags": []
+  },
+  {
+    "slug": "gojob",
+    "title": "GOJOB Brasil",
+    "description": "Creative direction, brand positioning and a visual identity refresh for GOJOB Brasil.",
+    "expertise": "Brand Strategy · Visual Identity",
+    "year": "2025",
+    "category": "Branding",
+    "category_key": "branding",
+    "featured": false,
+    "case_study": true,
+    "tags": [
+      "uiux"
+    ]
+  },
+  {
+    "slug": "carpal-e-voce",
+    "title": "A Carpal é Você!",
+    "description": "Campaign concept and visual direction for the 2023 Carpal Tratores convention.",
+    "expertise": "Campaign Concept · Art Direction",
+    "year": "2023",
+    "category": "Campaigns",
+    "category_key": "campaigns",
+    "featured": false,
+    "case_study": true,
+    "tags": []
+  },
+  {
+    "slug": "winner-circle-sankhya",
+    "title": "Winner Circle — Sankhya",
+    "description": "Recognition experience and campaign design for Sankhya.",
+    "expertise": "Campaign · Art Direction",
+    "year": "—",
+    "category": "Campaigns",
+    "category_key": "campaigns",
+    "featured": false,
+    "case_study": true,
+    "tags": []
+  },
+  {
+    "slug": "multiagribusiness-platform",
+    "title": "MultiAgribusiness Platform",
+    "description": "Digital platform exploration for agriculture.",
+    "expertise": "Digital Product · UI/UX",
+    "year": "—",
+    "category": "AI & Digital",
+    "category_key": "digital",
+    "featured": false,
+    "case_study": true,
+    "tags": [
+      "uiux"
+    ]
+  },
+  {
+    "slug": "inttegra-campaign",
+    "title": "Inttegra Campaign",
+    "description": "Campaign art direction and communication systems.",
+    "expertise": "Campaign · Art Direction",
+    "year": "—",
+    "category": "Campaigns",
+    "category_key": "campaigns",
+    "featured": false,
+    "case_study": true,
+    "tags": []
+  },
+  {
+    "slug": "sankhya-bbq",
+    "title": "Sankhya BBQ 2025",
+    "description": "Visual communication for an experiential event.",
+    "expertise": "Event · Art Direction",
+    "year": "2025",
+    "category": "Campaigns",
+    "category_key": "campaigns",
+    "featured": false,
+    "case_study": true,
+    "tags": []
+  },
+  {
+    "slug": "congeo-microworld",
+    "title": "Congeo — MicroWorld",
+    "description": "Image manipulation and campaign composition.",
+    "expertise": "Key Visual · Art Direction",
+    "year": "—",
+    "category": "Campaigns",
+    "category_key": "campaigns",
+    "featured": false,
+    "case_study": true,
+    "tags": []
+  },
+  {
+    "slug": "agro-social-2025",
+    "title": "Agro Social Media 2025",
+    "description": "Social-first compositions for the agribusiness sector.",
+    "expertise": "Social Media · Art Direction",
+    "year": "2025",
+    "category": "Campaigns",
+    "category_key": "campaigns",
+    "featured": false,
+    "case_study": true,
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "slug": "nectar-sistemas",
+    "title": "Néctar Sistemas — UI/UX",
+    "description": "Interface and user experience design exploration.",
+    "expertise": "UI/UX · Digital",
+    "year": "—",
+    "category": "AI & Digital",
+    "category_key": "digital",
+    "featured": false,
+    "case_study": true,
+    "tags": [
+      "uiux"
+    ]
+  },
+  {
+    "slug": "jorge-maquinas",
+    "title": "Jorge Máquinas — Key Visual",
+    "description": "Uma linguagem de campanha que aproxima as máquinas da rotina de quem trabalha no campo.",
+    "expertise": "Key visual · Mídia externa",
+    "year": "—",
+    "category": "Campaigns",
+    "category_key": "campaigns",
+    "featured": false,
+    "case_study": true,
+    "tags": []
+  },
+  {
+    "slug": "pampa-mf",
+    "title": "Pampa MF — Massey Ferguson",
+    "description": "Uma seleção de peças que mostra o key visual da Pampa MF em formatos físicos e digitais.",
+    "expertise": "Key visual · Mídia externa · Social Media",
+    "year": "—",
+    "category": "Campaigns",
+    "category_key": "campaigns",
+    "featured": false,
+    "case_study": true,
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "slug": "herbimaq-360",
+    "title": "Herbimaq 360",
+    "description": "Uma campanha que mostra diferentes operações do campo em uma mesma paisagem.",
+    "expertise": "Campanha · Direção de arte",
+    "year": "—",
+    "category": "Campaigns",
+    "category_key": "campaigns",
+    "featured": false,
+    "case_study": true,
+    "tags": []
+  },
+  {
+    "slug": "origens-guimaquina",
+    "title": "Origens — 30 anos Guimáquina",
+    "description": "Uma campanha de aniversário que traz família, memória e trabalho no campo para o centro da história.",
+    "expertise": "Campanha de aniversário · Key visual",
+    "year": "—",
+    "category": "Campaigns",
+    "category_key": "campaigns",
+    "featured": false,
+    "case_study": true,
+    "tags": []
+  },
+  {
+    "slug": "transcal",
+    "title": "Transcal — 40 anos",
+    "description": "Uma assinatura de 40 anos que percorre materiais institucionais, brindes e comunicação externa.",
+    "expertise": "Identidade comemorativa · Aplicações",
+    "year": "—",
+    "category": "Branding",
+    "category_key": "branding",
+    "featured": false,
+    "case_study": true,
+    "tags": []
+  },
+  {
+    "slug": "eleri-hamer",
+    "title": "Eleri Hamer",
+    "description": "Um mídia kit que organiza a apresentação profissional de Eleri Hamer e seus temas de atuação.",
+    "expertise": "Mídia kit · Design editorial",
+    "year": "—",
+    "category": "Print design",
+    "category_key": "print",
+    "featured": false,
+    "case_study": true,
+    "tags": []
+  },
+  {
+    "slug": "simone-antoniolli",
+    "title": "Simone Antoniolli — S.A. Soluções",
+    "description": "Um mídia kit para apresentar a profissional, sua atuação e as soluções que oferece.",
+    "expertise": "Mídia kit · Design editorial",
+    "year": "—",
+    "category": "Print design",
+    "category_key": "print",
+    "featured": false,
+    "case_study": true,
+    "tags": []
+  },
+  {
+    "slug": "indutar",
+    "title": "Indutar — Site institucional",
+    "description": "Uma apresentação digital para o universo de máquinas e implementos da Indutar.",
+    "expertise": "UI/UX · Direção visual",
+    "year": "—",
+    "category": "AI & Digital",
+    "category_key": "digital",
+    "featured": false,
+    "case_study": true,
+    "tags": [
+      "uiux"
+    ]
+  },
+  {
+    "slug": "site-pis7",
+    "title": "Pis7 — Site da agência",
+    "description": "Um site que apresenta a agência Pis7, seu trabalho e a equipe por trás dos projetos.",
+    "expertise": "UI/UX · Direção visual",
+    "year": "—",
+    "category": "AI & Digital",
+    "category_key": "digital",
+    "featured": false,
+    "case_study": true,
+    "tags": [
+      "uiux"
+    ]
+  },
+  {
+    "slug": "site-nutrial",
+    "title": "Nutrial — Site institucional",
+    "description": "Duas páginas que apresentam a Nutrial e organizam suas soluções em uma experiência digital.",
+    "expertise": "UI/UX · Direção visual",
+    "year": "—",
+    "category": "AI & Digital",
+    "category_key": "digital",
+    "featured": false,
+    "case_study": true,
+    "tags": [
+      "uiux"
+    ]
+  },
+  {
+    "slug": "raizes",
+    "title": "Raízes",
+    "description": "Uma identidade que leva referências do campo para o símbolo, a paleta e as aplicações de campanha.",
+    "expertise": "Identidade visual · Campanha",
+    "year": "—",
+    "category": "Branding",
+    "category_key": "branding",
+    "featured": false,
+    "case_study": true,
+    "tags": []
+  },
+  {
+    "slug": "ceifanorte",
+    "title": "Ceifanorte",
+    "description": "Uma apresentação de marca com aplicações que conectam identidade e comunicação no agronegócio.",
+    "expertise": "Identidade visual · Aplicações",
+    "year": "—",
+    "category": "Branding",
+    "category_key": "branding",
+    "featured": false,
+    "case_study": true,
+    "tags": []
+  },
+  {
+    "slug": "grupo-guimaraes",
+    "title": "Grupo Guimarães",
+    "description": "Uma seleção de campanhas e capas digitais para as marcas do Grupo Guimarães.",
+    "expertise": "Direção de arte · Comunicação digital",
+    "year": "—",
+    "category": "Campaigns",
+    "category_key": "campaigns",
+    "featured": false,
+    "case_study": true,
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "slug": "fenix-sementes",
+    "title": "Fênix Sementes",
+    "description": "A assinatura Fênix aplicada à embalagem e aos elementos que acompanham a identificação do produto.",
+    "expertise": "Identidade visual · Embalagem",
+    "year": "—",
+    "category": "Branding",
+    "category_key": "branding",
+    "featured": false,
+    "case_study": true,
+    "tags": []
+  },
+  {
+    "slug": "rendze",
+    "title": "RendZê",
+    "description": "Uma apresentação de marca que reúne conceito, linguagem visual e desdobramentos da assinatura RendZê.",
+    "expertise": "Estratégia · Identidade visual",
+    "year": "—",
+    "category": "Branding",
+    "category_key": "branding",
+    "featured": false,
+    "case_study": true,
+    "tags": []
+  },
+  {
+    "slug": "smartly",
+    "title": "Smartly",
+    "description": "Um sistema visual que leva a identidade Smartly do símbolo às aplicações de uso diário.",
+    "expertise": "Rebranding · Sistema visual",
+    "year": "—",
+    "category": "Branding",
+    "category_key": "branding",
+    "featured": false,
+    "case_study": true,
+    "tags": []
+  },
+  {
+    "slug": "omni-agro",
+    "title": "Omni Agro",
+    "description": "Uma identidade visual que se estende da apresentação institucional ao site da Omni Agro.",
+    "expertise": "Identidade visual · UI/UX",
+    "year": "—",
+    "category": "Branding",
+    "category_key": "branding",
+    "featured": false,
+    "case_study": true,
+    "tags": [
+      "uiux"
+    ]
+  },
+  {
+    "slug": "impressos",
+    "title": "Impressos — Massey Ferguson",
+    "description": "Uma seleção de painéis de grande formato para comunicar máquinas, tecnologia e pós-venda.",
+    "expertise": "Design impresso · Painéis",
+    "year": "—",
+    "category": "Print design",
+    "category_key": "print",
+    "featured": false,
+    "case_study": true,
+    "tags": []
+  },
+  {
+    "slug": "entre-linhas-aerofito",
+    "title": "Entre Linhas — Aerofito",
+    "description": "Uma campanha que transforma o ritmo das linhas de plantio em linguagem gráfica.",
+    "expertise": "Conceito de campanha · Sistema visual",
+    "year": "—",
+    "category": "Campaigns",
+    "category_key": "campaigns",
+    "featured": false,
+    "case_study": true,
+    "tags": []
+  },
+  {
+    "slug": "antilhas",
+    "title": "Antilhas — Comunicação imobiliária",
+    "description": "Uma seleção de comunicação imobiliária para Antilhas, do book às peças de mídia externa.",
+    "expertise": "Campanha · Direção de arte",
+    "year": "—",
+    "category": "Campaigns",
+    "category_key": "campaigns",
+    "featured": false,
+    "case_study": true,
+    "tags": []
+  }
+]

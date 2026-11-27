@@ -1,0 +1,34 @@
+{
+  "backup": "D:\\Portfólio Higor 2027 - Codex\\higor-release\\backups\\before-portfolio-evolution-20261105-015948",
+  "modified": [
+    "scripts/preview-agenzo.mjs",
+    "scripts/build.py",
+    "data/projects.json",
+    "dist/preview-agenzo.html"
+  ],
+  "added": [
+    "content\\evolution\\selected.html",
+    "content\\evolution\\all-work.html",
+    "content\\evolution\\behind-visual.html",
+    "content\\evolution\\credentials.html",
+    "content\\evolution\\career.html",
+    "content\\evolution\\experience.html",
+    "content\\evolution\\portraits.html",
+    "content\\evolution\\brands.html",
+    "content\\evolution\\languages.html",
+    "content\\evolution\\whatsapp.html",
+    "content\\evolution\\selected.html",
+    "dist\\assets\\portfolio-evolution.css",
+    "dist\\assets\\portfolio-evolution.js",
+    "scripts\\portfolio-evolution.mjs"
+  ],
+  "media_count": 25,
+  "selected": [
+    "Centro Oeste",
+    "German",
+    "Fragma",
+    "Caramuru Girassol",
+    "6th Grain",
+    "Flora & Fruto"
+  ]
+}

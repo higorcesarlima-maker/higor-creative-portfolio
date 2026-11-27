@@ -1,0 +1,24 @@
+import fs from 'node:fs';
+import path from 'node:path';
+const featured=['rebranding-centro-oeste','brand-german','fragma-studio','caramuru-girassol','6th-grain','flora-fruto'];
+export function applyEvolution(s){
+ const read=name=>fs.readFileSync(path.resolve('higor-release/content/evolution',name+'.html'),'utf8');
+ s=s.replace('<body class="page-home">','<body class="page-home" id="higor-real-home">');
+ s=s.replace(/<section class="works wrap"[\s\S]*?<\/section>/,()=>read('selected'));
+ s=s.replace(/<div class="ribbon-shell">[\s\S]*?<\/section><p class="ribbon-hint wrap">[\s\S]*?<\/p><\/div>/,'');
+ s=s.replace(/(<section class="intro" id="about">[\s\S]*?<\/section>)/,match=>match+read('all-work')+read('behind-visual'));
+ s=s.replace('<section class="intro" id="about">',read('brands')+'<section class="intro" id="about">');
+ s=s.replace('<section class="reel-section wrap"',read('credentials')+read('career')+read('experience')+'<section class="reel-section wrap"');
+ s=s.replace('<footer class="site-footer" id="contact">',read('portraits')+'<footer class="site-footer" id="contact">');
+ s=s.replace('<div class="agenzo-content">','<div class="agenzo-content">'+read('languages'));
+ s=s.replace('CREATIVE DIRECTION &amp; DESIGN','CREATIVE DIRECTION · BRAND STRATEGY · GENERATIVE AI');
+ s=s.replace(/(<section class="service-section\b[\s\S]*?<\/section>)/,match=>match.replace(/<img\b[^>]*>/g,''));
+ s=s.replaceAll('Three perspectives. One creative practice.','Six perspectives. One creative practice.').replaceAll('Three projects, three different perspectives on one creative practice.','Six projects, six different perspectives on one creative practice.');
+ s=s.replace('data-count="3" data-suffix="">03</strong>','data-count="6" data-suffix="">06</strong>');
+ s=s.replace('</head>','<link rel="stylesheet" href="assets/portfolio-evolution.css"><script src="assets/portfolio-evolution.js" defer></script></head>');
+ s=s.replace('</body>',read('whatsapp')+'</body>');
+ const dataPath=path.resolve('higor-release/data/projects.json');
+ const projects=JSON.parse(fs.readFileSync(dataPath,'utf8'));projects.forEach(p=>p.featured=featured.includes(p.slug));
+ fs.writeFileSync(dataPath,JSON.stringify(projects,null,2)+'\n');
+ return s;
+}

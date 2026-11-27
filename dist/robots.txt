@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://higor-cesar-creative-portfolio.higorcesarlima.chatgpt.site/sitemap.xml

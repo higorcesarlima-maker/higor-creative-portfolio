@@ -1,0 +1,117 @@
+.carpal-case .carpal-accent, .carpal-case .gallery-heading h2 span { color: #f4cc42; }
+.carpal-case .source-story h2 { margin-top: 0; }
+.carpal-statement { background: #395bc5; color: #fff; padding-block: clamp(55px,8vw,120px); }
+.carpal-statement .case-eyebrow { color: #fff; }
+.carpal-statement h2 { font-size: clamp(42px,7vw,104px); line-height: 1; margin: 28px 0; }
+.carpal-statement p { max-width: 550px; font-size: 18px; line-height: 1.6; margin-bottom: 0; }
+.carpal-gallery-heading { padding-top: 75px; }
+.carpal-gallery { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.carpal-gallery figure:last-child { grid-column: 1 / -1; }
+@media (max-width: 760px) {
+  .carpal-gallery-heading { padding-top: 45px; }
+  .carpal-gallery { grid-template-columns: 1fr; }
+}
+.carpal-case {
+  --carpal-navy: #101f4d;
+  --carpal-blue: #213d89;
+  --carpal-yellow: #ffcc24;
+}
+.carpal-case .case-rail a:hover, .carpal-case .case-quick a span {
+  color: var(--carpal-yellow);
+}
+.carpal-statement {
+  background: var(--carpal-blue);
+  border-block-end: 5px solid var(--carpal-yellow);
+  overflow: hidden;
+}
+.carpal-statement > div { position: relative; isolation: isolate; }
+.carpal-statement h2, .carpal-statement p { position: relative; }
+.carpal-hexagons {
+  position: absolute;
+  inset: 50% 4% auto auto;
+  width: clamp(220px, 33vw, 560px);
+  aspect-ratio: 1.5;
+  transform: translateY(-50%);
+  z-index: -1;
+  opacity: .25;
+  pointer-events: none;
+}
+.carpal-hexagons span {
+  position: absolute;
+  width: 53%;
+  aspect-ratio: 1.15;
+  clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
+  background: var(--carpal-yellow);
+}
+.carpal-hexagons span:nth-child(2) { inset: 36% 0 auto auto; background: #86aaff; }
+.carpal-hexagons span:nth-child(3) { inset: 72% auto auto 0; opacity: .45; }
+#social, #agenda { scroll-margin-top: 155px; }
+.carpal-chapter { padding-block: clamp(56px, 8vw, 118px); }
+.carpal-chapter-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  align-items: end;
+  gap: 22px 52px;
+  margin-bottom: clamp(26px, 4vw, 52px);
+}
+.carpal-chapter-heading h2 {
+  font-size: clamp(43px, 6vw, 88px);
+  line-height: .98;
+  margin: 18px 0 0;
+  text-wrap: balance;
+}
+.carpal-chapter-heading h2 span { color: var(--carpal-yellow); }
+.carpal-chapter-heading p { max-width: 40ch; color: #d1d4df; line-height: 1.6; margin: 0; }
+.carpal-media-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(12px, 2vw, 24px);
+}
+.carpal-media-grid .carpal-wide { grid-column: 1 / -1; }
+.carpal-media-grid .source-media { margin: 0; }
+.carpal-agenda {
+  background: var(--carpal-navy);
+  border-top: 1px solid #ffffff30;
+}
+.carpal-agenda .case-eyebrow, .carpal-signature .case-eyebrow { color: #d3dcef; }
+.carpal-agenda .carpal-media-grid img {
+  aspect-ratio: 3 / 2;
+  object-fit: contain;
+  background: #050505;
+}
+.carpal-paper-stage {
+  display: grid;
+  grid-template-columns: minmax(0, 2.35fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(20px, 4vw, 72px);
+  padding: clamp(22px, 6vw, 92px);
+  margin-top: clamp(18px, 3vw, 38px);
+  border-radius: 18px;
+  background: radial-gradient(ellipse at 28% 20%, #3b62bb, var(--carpal-navy) 83%);
+  border: 1px solid #ffffff26;
+}
+.carpal-paper-stage > span { grid-column: 1 / -1; }
+.carpal-paper-stage .source-media { margin: 0; border-radius: 3px; }
+.carpal-paper-stage img { box-shadow: 0 12px 22px #050b23a8; }
+.carpal-paper-spread { transform: rotate(-3deg); }
+.carpal-paper-insert { transform: rotate(4deg); }
+.carpal-signature {
+  border-top: 5px solid var(--carpal-yellow);
+  background: #091636;
+  text-align: center;
+  padding-block: clamp(70px, 12vw, 185px);
+}
+.carpal-signature img { display: block; width: min(78%, 720px); height: auto; margin: 25px auto 0; }
+@media (max-width: 760px) {
+  .carpal-chapter-heading { grid-template-columns: 1fr; }
+  .carpal-paper-stage { gap: 20px; }
+}
+@media (max-width: 500px) {
+  .carpal-media-grid, .carpal-paper-stage { grid-template-columns: 1fr; }
+  .carpal-paper-stage .carpal-paper-insert { width: min(65%, 230px); margin-inline: auto; }
+}
+
+/* Track v1 / agenda */
+.carpal-agenda .carpal-media-grid .source-media,
+.carpal-agenda .carpal-media-grid img { background: #fff; }
+.carpal-agenda .carpal-media-grid figcaption { background: #fff; color: #293754; }
