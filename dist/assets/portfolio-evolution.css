@@ -560,3 +560,46 @@ html{scroll-padding-top:95px}
   #higor-real-home #home .agenzo-title h1 { font-size: clamp(47px, 11.8vw, 73px); }
   #higor-real-home #home .agenzo-shade { background: linear-gradient(90deg, #0a0a0ae0, #0a0a0a80); }
 }
+
+.language-dialog {
+  box-sizing: border-box;
+  width: min(28rem, calc(100% - 2rem));
+  max-height: calc(100% - 2rem);
+  padding: clamp(1.25rem, 5vw, 2rem);
+  border: 1px solid #ffffff38;
+  border-radius: 1rem;
+  background: #161413;
+  color: #fff;
+  font-family: inherit;
+}
+.language-dialog::backdrop { background: #000b; }
+.language-dialog h2 {
+  margin: 0 0 1.25rem;
+  font-size: clamp(1.5rem, 6vw, 2rem);
+  line-height: 1.1;
+}
+.language-dialog h2 span { display: block; }
+.language-dialog h2 span + span {
+  margin-top: .4rem;
+  color: #d4cbc6;
+  font-size: 1rem;
+  font-weight: 400;
+}
+.language-dialog-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .625rem;
+}
+.language-dialog-options button {
+  flex: 1 0 auto;
+  min-height: 44px;
+  padding: .625rem .875rem;
+  border: 1px solid #ffffff45;
+  border-radius: .5rem;
+  background: #25201e;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+.language-dialog-options button:hover { border-color: #ff8c65; }
+.language-dialog-options button:focus-visible { outline: 2px solid #ff8c65; outline-offset: 3px; }
