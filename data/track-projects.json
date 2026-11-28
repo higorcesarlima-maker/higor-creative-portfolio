@@ -348,5 +348,19 @@
     "featured": false,
     "case_study": true,
     "tags": []
+  },
+  {
+    "slug": "upl-openag",
+    "title": "UPL OpenAg — Plataforma de Sustentabilidade",
+    "description": "Design de uma plataforma que organiza soluções, cursos e conteúdos de sustentabilidade para produtores e profissionais do agro.",
+    "expertise": "UI/UX · Direção visual",
+    "year": "—",
+    "category": "AI & Digital",
+    "category_key": "digital",
+    "featured": false,
+    "case_study": true,
+    "tags": [
+      "uiux"
+    ]
   }
 ]
