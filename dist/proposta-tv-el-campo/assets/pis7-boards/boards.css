@@ -1,0 +1,12 @@
+.pis7-boards{max-width:1280px;margin:0 auto;padding:clamp(2rem,6vw,5rem) clamp(1rem,4vw,3rem)}
+.pis7-boards h2{margin:0 0 1rem}
+.pis7-boards p{max-width:65ch;margin:0 0 1.75rem}
+.pis7-boards-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.pis7-boards figure{min-width:0;margin:0}
+.pis7-boards figure a{display:block;background:#202524;overflow:hidden;border-radius:.35rem}
+.pis7-boards img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}
+.pis7-boards-pages img{aspect-ratio:4/3;object-fit:cover;object-position:top}
+.pis7-boards figcaption{margin:.55rem 0 1rem;font-size:.9rem}
+.pis7-boards summary{cursor:pointer;width:fit-content;padding:.65rem 0;margin:1rem 0;font-weight:600}
+@media(max-width:850px){.pis7-boards-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.pis7-boards-grid{grid-template-columns:1fr}}
