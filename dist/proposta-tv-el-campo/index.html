@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Proposta comercial | TV El Campo por Higor César</title>
+<title>Proposta comercial | Agro em Dia por Higor César</title>
 <link rel="preload" href="assets/geist-variable.ttf" as="font" type="font/ttf" crossorigin>
 <style>
   #higor-proposta-wireframe{--ink:#191615;--paper:#faf6f0;--line:#bcb0a4;--accent:#ff5b1e;background:var(--paper);color:var(--ink);font:16px/1.5 Arial,sans-serif}
@@ -92,7 +92,25 @@
   @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 <link rel="stylesheet" href="assets/direcao-visual.css?v=22">
-</head>
+<style>
+#higor-proposta-wireframe .agro-hero{display:block;padding:clamp(28px,6vw,90px);min-height:0}
+#higor-proposta-wireframe .agro-hero-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,5vw,80px);align-items:center;max-width:1400px;margin:auto}
+#higor-proposta-wireframe .agro-hero .hc-hero-copy{position:static;max-width:none;padding:0}
+#higor-proposta-wireframe .agro-hero h1{font-size:clamp(42px,6.8vw,100px);line-height:.98;margin:20px 0}
+#higor-proposta-wireframe .agro-cover{aspect-ratio:1.15;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(22px,4vw,55px);border-radius:18px;background:radial-gradient(ellipse at 85% 85%,#b5d465,transparent 52%),linear-gradient(145deg,#29452c,#10251c);color:#f5f5dc;overflow:hidden}
+#higor-proposta-wireframe .agro-cover span,#higor-proposta-wireframe .agro-cover small{letter-spacing:.13em;font-size:clamp(11px,1.2vw,16px)}
+#higor-proposta-wireframe .agro-cover strong{font-size:clamp(38px,5vw,80px);line-height:.98;max-width:7ch;letter-spacing:-.055em}
+#higor-proposta-wireframe .agro-total{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:24px 0;border-top:1px solid currentColor;font-size:clamp(20px,3vw,36px)}
+@media(max-width:760px){#higor-proposta-wireframe .agro-hero-inner{grid-template-columns:1fr}#higor-proposta-wireframe .agro-cover{aspect-ratio:1.8}#higor-proposta-wireframe .agro-total{flex-wrap:wrap}}
+</style><style>
+#higor-proposta-wireframe .agro-cover{position:relative;display:block;aspect-ratio:1.15;margin:0;padding:0;isolation:isolate;background:#162344}
+#higor-proposta-wireframe .agro-cover img{display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:46% center;z-index:-2}
+#higor-proposta-wireframe .agro-cover::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,15,35,.48),transparent 28%,transparent 65%,rgba(8,15,35,.8));z-index:-1;pointer-events:none}
+#higor-proposta-wireframe .agro-cover figcaption{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;padding:clamp(20px,3vw,42px);color:#fff}
+#higor-proposta-wireframe .agro-cover figcaption span{font-weight:600;letter-spacing:.13em}
+#higor-proposta-wireframe .agro-cover figcaption a{font-size:12px;color:#fff;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:760px){#higor-proposta-wireframe .agro-cover{aspect-ratio:1.65}}
+</style></head>
 <body>
 <div id="higor-proposta-wireframe" lang="pt-BR">
   <header>
@@ -105,74 +123,40 @@
     <a class="hc-action hc-header-action" href="#hc-briefing">Briefing</a>
   </header>
   <main id="conteudo">
-  <section class="hc-hero" aria-labelledby="hc-titulo">
-    <div class="hc-hero-art" aria-hidden="true">
-      <video class="hc-home-video" muted playsinline preload="metadata" poster="assets/hero-abstract.webp">
-        <source src="assets/home-higor.mp4" type="video/mp4">
-      </video>
-    </div>
-    <div class="hc-hero-copy">
-      <div class="hc-client-brand"><img src="assets/tv-el-campo.png" width="240" height="172" alt="Logo da TV El Campo"></div>
-      <p class="hc-label">Proposta comercial · TV El Campo</p>
-      <h1 id="hc-titulo">O próximo leilão começa <em>na TV El Campo.</em></h1>
-      <p>Uma nova página inicial para encontrar o leilão ao vivo e descobrir qual evento vem a seguir.</p>
-    </div>
-    <div class="hc-macbook">
-      <div class="hc-macbook-screen">
-    <section id="hc-experiencia" aria-labelledby="hc-contexto">
-      <div class="hc-demo-bar">
-        <h2 id="hc-contexto" class="hc-demo-title">Central de leilões</h2>
-        <div class="hc-controls hc-journey" role="group" aria-label="Estados da página inicial">
-          <button type="button" data-journey="live" aria-pressed="true">Ao vivo</button>
-          <button type="button" data-journey="agenda" aria-pressed="false">Agenda</button>
-        </div>
+
+  <section class="hc-hero agro-hero" aria-labelledby="hc-titulo">
+    <div class="agro-hero-inner">
+      <div class="hc-hero-copy">
+        <p class="hc-label">Proposta comercial · Agro em Dia</p>
+        <h1 id="hc-titulo">Agro em Dia <em>na apresentação à CNBC.</em></h1>
+        <p>Site de apresentação institucional e rebranding para comunicar o posicionamento do Agro em Dia e sua proposta de inclusão na CNBC.</p>
+        <a class="hc-action" href="#hc-investimento">Ver orçamento</a>
       </div>
-      <div class="hc-journey-preview" data-journey-preview data-state="live" aria-live="polite">
-        <div class="hc-demo-copy">
-          <p class="hc-label" data-journey-label>Transmissão em andamento</p>
-          <h3 data-journey-title>O leilão já começou.</h3>
-          <p data-journey-copy>Assista à transmissão em andamento.</p>
-        </div>
-        <div class="hc-demo-visual">
-          <video class="hc-auction-video" poster="assets/leilao-poster.webp" controls muted playsinline loop preload="none" aria-label="Prévia animada com uma imagem ilustrativa de um touro Angus">
-            <source src="assets/leilao-preview.mp4" type="video/mp4">
-          </video>
-          <div class="hc-player-caption">Imagem ilustrativa</div>
-          <div class="hc-agenda-shape">
-            <p class="hc-label">Agenda de leilões</p>
-            <p>Próximas transmissões</p>
-            <span>Data · Horário · Leiloeira</span>
-          </div>
-        </div>
-      </div>
-    </section>
-      </div>
-      <div class="hc-macbook-base" aria-hidden="true"></div>
+      <figure class="agro-cover">
+        <img src="assets/cnbc-estudio.webp" alt="Estúdio da CNBC Brasil com o nome CNBC iluminado em azul" width="2560" height="1291" fetchpriority="high">
+        <figcaption><span>AGRO EM DIA</span><a href="https://timesbrasil.com.br/parcerias-multiplataforma/lider-de-jornalismo-de-negocios/" target="_blank" rel="noopener noreferrer">Foto · Times Brasil / CNBC</a></figcaption>
+      </figure>
     </div>
   </section>
 
   <section class="hc-context" aria-labelledby="hc-context-title">
-    <h2 id="hc-context-title">Quem entra quer saber: <em>qual é o próximo leilão?</em></h2>
-    <p>O redesign da página inicial organiza a programação em dois momentos: transmissão em destaque quando há um evento ao vivo e agenda em primeiro plano quando o próximo leilão ainda vai começar.</p>
+    <p class="hc-label">Objetivo</p>
+    <h2 id="hc-context-title">Uma apresentação clara para a <em>CNBC.</em></h2>
+    <p>O site apresentará o Agro em Dia, contextualizará a atuação da CNBC no mundo e no Brasil e explicará a proposta de inclusão do projeto.</p>
   </section>
   <section class="hc-scope" aria-labelledby="hc-escopo">
     <div class="hc-scope-intro">
-      <p class="hc-label">Escopo da proposta</p>
-      <h2 id="hc-escopo">O que está incluso nesta etapa</h2>
-      <p>Uma nova página inicial para apresentar o leilão ao vivo e a agenda da TV El Campo.</p>
+      <p class="hc-label">Escopo da proposta</p><h2 id="hc-escopo">O que será desenvolvido</h2>
+      <p>Duas entregas complementares para apresentar o projeto e sua identidade.</p>
       <a class="hc-action" href="#hc-investimento">Ver investimento</a>
     </div>
     <div class="hc-scope-deliverables">
-    <div class="hc-grid">
-      <div><div class="hc-scope-art hc-art-mood" aria-hidden="true"><i></i><i></i><i></i><i></i></div><h3>Uma direção visual</h3><p>Briefing e moodboard com referências de cor, tipografia, imagens e movimento para a home.</p></div>
-      <div class="hc-scope-feature"><div class="hc-scope-art hc-art-screen" aria-hidden="true"><i></i><i></i></div><h3>Redesign da página inicial</h3><p>Layouts para desktop e celular, com hierarquia, textos principais e chamadas para a transmissão ao vivo e a agenda de leilões.</p></div>
-      <div><div class="hc-scope-art hc-art-motion" aria-hidden="true"><i></i><i></i><i></i></div><h3>6 criativos para redes sociais</h3><p>Seis peças para aplicar a direção visual à divulgação de leilões, agendas e transmissões.</p></div>
-    </div>
-    <p class="hc-spaced">Entrega dos arquivos de design, sem programação ou publicação.</p>
-    <div class="hc-blog hc-spaced">
-      <h3>Possíveis próximas etapas</h3>
-      <p>Rebranding completo, telas do blog e do acervo, classificação de cerca de 60 transmissões antigas e novos criativos podem ser orçados à parte.</p>
-    </div>
+      <div class="hc-grid">
+        <div><div class="hc-scope-art hc-art-screen" aria-hidden="true"><i></i><i></i></div><h3>Site de apresentação</h3><p>Experiência institucional para apresentar o Agro em Dia à CNBC, com contexto sobre a presença global e brasileira da emissora e a proposta de inclusão do projeto.</p></div>
+        <div><div class="hc-scope-art hc-art-mood" aria-hidden="true"><i></i><i></i><i></i><i></i></div><h3>Rebranding do Agro em Dia</h3><p>Revisão da identidade visual, com direção criativa, marca, paleta, tipografia e orientações para aplicação.</p></div>
+        <div><div class="hc-scope-art hc-art-motion" aria-hidden="true"><i></i><i></i><i></i></div><h3>Público dos entrevistados</h3><p>Seção do site dedicada ao perfil dos entrevistados e ao público que o projeto pretende alcançar, com informações validadas no briefing.</p></div>
+      </div>
+      <p class="hc-spaced">O conteúdo institucional e as informações sobre a CNBC serão validados com o cliente durante o projeto.</p>
     </div>
   </section>
   <section id="hc-projetos" aria-labelledby="hc-projetos-titulo">
@@ -260,83 +244,21 @@
       </div>
     </div>
   </section>
+
   <section id="hc-investimento" aria-labelledby="hc-investimento-titulo">
-    <div class="hc-quote-intro">
-      <p class="hc-label">Orçamento · TV El Campo</p>
-      <h2 id="hc-investimento-titulo">Quanto vou investir nesse projeto?</h2>
-    </div>
-    <article class="hc-quote-service">
-      <div class="hc-service-intro">
-        <div class="hc-service-kicker"><svg class="hc-service-icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg><span>Serviço solicitado</span></div>
-        <h3>Direção visual</h3><p>Briefing e moodboard para definir como a marca aparece na página inicial.</p>
-      </div>
-      <ul>
-        <li>Alinhamento de público e prioridades</li>
-        <li>Referências de cor, tipografia e imagem</li>
-        <li>Uma direção visual para aprovação</li>
-      </ul>
-      <div class="hc-service-value"><p class="hc-value-label">Valor do serviço</p><strong><small>R$</small> 300<small>,00</small></strong></div>
-    </article>
+    <div class="hc-quote-intro"><p class="hc-label">Orçamento · Agro em Dia</p><h2 id="hc-investimento-titulo">Investimento do projeto</h2></div>
     <article class="hc-quote-service hc-quote-featured">
-      <div class="hc-service-intro">
-        <div class="hc-service-kicker"><svg class="hc-service-icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4M3 8h18"/></svg><span>Serviço solicitado</span></div>
-        <h3>Redesign da página inicial</h3><p>Layout para desktop e celular, com uma rodada de ajustes.</p>
-      </div>
-      <ul>
-        <li>Hierarquia, textos principais e chamadas</li>
-        <li>Destaque para o leilão ao vivo</li>
-        <li>Agenda dos próximos leilões</li>
-      </ul>
-      <div class="hc-service-value"><p class="hc-value-label">Valor do redesign</p><strong><small>R$</small> 1.500<small>,00</small></strong></div>
+      <div class="hc-service-intro"><h3>Site de apresentação</h3><p>Apresentação institucional do Agro em Dia para a CNBC.</p></div>
+      <ul><li>Apresentação do Agro em Dia e de sua proposta de inclusão</li><li>Contexto da CNBC no mundo e no Brasil</li><li>Perfil dos entrevistados e público-alvo</li><li>Design responsivo para desktop e celular</li></ul>
+      <div class="hc-service-value"><p class="hc-value-label">Site</p><strong><small>R$</small> 3.000<small>,00</small></strong></div>
     </article>
     <article class="hc-quote-service">
-      <div class="hc-service-intro">
-        <div class="hc-service-kicker"><svg class="hc-service-icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="4" width="13" height="13" rx="2"/><path d="M8 20h10a2 2 0 0 0 2-2V8M7 13l3-3 4 4"/><circle cx="13" cy="8" r="1"/></svg><span>Serviço solicitado</span></div>
-        <h3>6 criativos para redes sociais</h3><p>Peças alinhadas à direção visual da TV El Campo.</p>
-      </div>
-      <ul>
-        <li>Criação do visual de seis peças</li>
-        <li>Conteúdo para divulgar leilões, agendas e transmissões</li>
-        <li>Formatos e canais definidos no briefing</li>
-      </ul>
-      <div class="hc-service-value"><p class="hc-value-label">Valor do serviço</p><strong><small>R$</small> 300<small>,00</small></strong></div>
+      <div class="hc-service-intro"><h3>Rebranding</h3><p>Nova direção de identidade visual para o Agro em Dia.</p></div>
+      <ul><li>Direção criativa e revisão da marca</li><li>Paleta de cores, tipografia e elementos visuais</li><li>Orientações de aplicação da identidade</li></ul>
+      <div class="hc-service-value"><p class="hc-value-label">Identidade visual</p><strong><small>R$</small> 2.000<small>,00</small></strong></div>
     </article>
-    <div class="hc-total hc-partner-total">
-      <p class="hc-discount-badge" aria-label="Desconto aproximado de 28,6 por cento">−28,6%</p>
-      <div class="hc-total-copy">
-        <p class="hc-total-kicker"><span aria-hidden="true">$</span> Investimento</p>
-        <h3>Valor total</h3>
-        <p>Recapitulando os entregáveis</p>
-        <ul class="hc-total-recap">
-          <li>Direção visual e moodboard</li>
-          <li>Redesign da home para desktop e celular</li>
-          <li>Seis criativos para redes sociais</li>
-        </ul>
-      </div>
-      <div class="hc-total-price">
-        <p class="hc-standard-price">O projeto custaria <s>R$ 2.100,00</s></p>
-        <p class="hc-discount">Na condição de parceria, você economiza <span>R$ 600,00</span>. A direção visual e os seis criativos entram no valor do redesign.</p>
-        <div class="hc-final-price"><span>Custo total</span><span class="hc-final-amount"><small>R$</small> 1.500<small>,00</small></span></div>
-      </div>
-      <dl class="hc-total-terms">
-        <div><dt>Pagamento</dt><dd>Condições a combinar.</dd></div>
-        <div><dt>Prazo</dt><dd>Cronograma a combinar no briefing.</dd></div>
-        <div><dt>Escopo</dt><dd>Entrega dos arquivos de design. Programação e publicação ficam fora do escopo.</dd></div>
-      </dl>
-    </div>
-    <div class="hc-quote-next">
-      <div class="hc-quote-next-copy">
-        <div class="hc-client-proof">
-          <span class="hc-client-avatars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-          <p class="hc-quote-next-title">Mais de 500 clientes</p>
-        </div>
-        <p class="hc-client-caption">Já atendemos mais de 500 clientes em projetos de design e comunicação. Retratos ilustrativos.</p>
-      </div>
-      <a class="hc-action hc-quote-cta" href="#hc-briefing">
-        <span class="hc-quote-cta-symbol"><span class="hc-quote-brand-mark"><img src="assets/higor-assinatura.png" width="2811" height="704" alt=""></span></span>
-        <span>Quero fechar o projeto</span>
-      </a>
-    </div>
+    <div class="agro-total"><span>Investimento total</span><strong>R$ 5.000,00</strong></div>
+    <div class="hc-quote-next"><div><p class="hc-quote-next-title">Vamos alinhar o projeto?</p><p>Preencha o briefing inicial para dar andamento.</p></div><a class="hc-action" href="#hc-briefing">Quero fechar o projeto</a></div>
   </section>
   <section id="hc-prazos" aria-labelledby="hc-prazos-titulo">
     <div class="hc-process-intro">
@@ -348,15 +270,15 @@
       <li><h3>Aceite do projeto</h3><p>Pagamento a combinar</p></li>
       <li><h3>Briefing e alinhamento</h3><p>Prioridades e cronograma</p></li>
       <li><h3>Moodboard</h3><p>Validação da direção visual</p></li>
-      <li><h3>Design da página</h3><p>Layouts para desktop e celular</p></li>
+      <li><h3>Design da página</h3><p>Site responsivo e identidade visual</p></li>
       <li><h3>Aprovação e ajustes</h3><p>Uma rodada de feedback</p></li>
-      <li class="hc-final-step"><h3>Entrega final do projeto</h3><p>Layouts da home e seis criativos</p></li>
+      <li class="hc-final-step"><h3>Entrega final do projeto</h3><p>Site de apresentação e identidade visual do Agro em Dia</p></li>
     </ol>
   </section>
   <section id="hc-briefing" aria-labelledby="hc-briefing-titulo">
     <div class="hc-close-intro">
       <img class="hc-closing-symbol" src="assets/higor-simbolo-3d.png" width="1024" height="1024" alt="" loading="lazy">
-      <h2 id="hc-briefing-titulo">Estamos prontos para redesenhar a home da <em>TV El Campo.</em></h2>
+      <h2 id="hc-briefing-titulo">Vamos desenvolver o <em>Agro em Dia.</em></h2>
     </div>
     <details class="hc-spaced">
       <summary class="hc-action">Preencher briefing inicial</summary>
@@ -365,10 +287,10 @@
         <label>Nome de quem responde<input name="Nome" autocomplete="name" required maxlength="100"></label>
         <label>E-mail de contato<input name="E-mail" type="email" autocomplete="email" required maxlength="160"></label>
       </div>
-      <label>Objetivos e prioridades<textarea name="Objetivos e prioridades" required maxlength="600" rows="3" placeholder="O que motivou o redesign? O que precisa melhorar primeiro?"></textarea></label>
-      <label>Público e posicionamento<textarea name="Público e posicionamento" required maxlength="600" rows="3" placeholder="Quem acompanha ou contrata a TV El Campo? O que diferencia a marca?"></textarea></label>
-      <label>Navegação e conteúdo<textarea name="Navegação e conteúdo" maxlength="600" rows="3" placeholder="Quais informações precisam aparecer nos destaques Ao vivo e Próximos leilões?"></textarea></label>
-      <label>Identidade visual e referências<textarea name="Identidade visual e referências" maxlength="600" rows="3" placeholder="Que elementos da marca vale preservar na página inicial? Se tiver referências e materiais, compartilhe os links."></textarea></label>
+      <label>Objetivos e prioridades<textarea name="Objetivos e prioridades" required maxlength="600" rows="3" placeholder="Qual é o objetivo da apresentação à CNBC?"></textarea></label>
+      <label>Público e posicionamento<textarea name="Público e posicionamento" required maxlength="600" rows="3" placeholder="Quem são os entrevistados e o público-alvo do Agro em Dia?"></textarea></label>
+      <label>Navegação e conteúdo<textarea name="Navegação e conteúdo" maxlength="600" rows="3" placeholder="Quais informações sobre a CNBC e o Agro em Dia devem aparecer?"></textarea></label>
+      <label>Identidade visual e referências<textarea name="Identidade visual e referências" maxlength="600" rows="3" placeholder="Quais elementos da marca devem ser preservados? Compartilhe referências e materiais."></textarea></label>
       <label>Interações, prazo e aprovações<textarea name="Interações, prazo e aprovações" maxlength="600" rows="3" placeholder="Há alguma interação importante, data de evento ou pessoa responsável por aprovar cada etapa?"></textarea></label>
       <div><button class="hc-action" type="submit">Preparar e-mail</button></div>
       <div data-brief-result hidden>
@@ -397,52 +319,18 @@
   (() => {
     const root = document.getElementById('higor-proposta-wireframe');
     const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-    const homeVideo = root.querySelector('.hc-home-video');
+
     if ('IntersectionObserver' in window && !reducedMotion.matches) {
       const entrances = new IntersectionObserver(entries => {
         for (const entry of entries) {
           if (!entry.isIntersecting) continue;
           entrances.unobserve(entry.target);
-          if (reducedMotion.matches || typeof entry.target.animate !== 'function') continue;
-          entry.target.animate(
-            [{ opacity: .45, transform: 'translateY(18px)' }, { opacity: 1, transform: 'translateY(0)' }],
-            { duration: 520, easing: 'cubic-bezier(.2,.7,.3,1)' }
-          );
+          if (!reducedMotion.matches && typeof entry.target.animate === 'function') {
+            entry.target.animate([{opacity:.45,transform:'translateY(18px)'},{opacity:1,transform:'translateY(0)'}],{duration:520,easing:'ease-out'});
+          }
         }
-      }, { rootMargin: '0px 0px -8% 0px' });
+      }, {rootMargin:'0px 0px -8% 0px'});
       root.querySelectorAll('main > section:not(.hc-hero), footer').forEach(section => entrances.observe(section));
-    }
-    homeVideo.addEventListener('timeupdate', () => {
-      if (homeVideo.currentTime >= 4.5) homeVideo.pause();
-    });
-    reducedMotion.addEventListener('change', () => {
-      if (reducedMotion.matches) homeVideo.pause();
-    });
-    if (!reducedMotion.matches) homeVideo.play().catch(() => {});
-    function reveal(element) {
-      if (reducedMotion.matches || typeof element.animate !== 'function') return;
-      for (const animation of element.getAnimations()) animation.cancel();
-      element.animate([{ opacity: .4, transform: 'translateY(8px)' }, { opacity: 1, transform: 'translateY(0)' }], { duration: 240, easing: 'ease-out' });
-    }
-    const journeys = {
-      live: ['Transmissão em andamento', 'O leilão já começou.', 'O evento em andamento ganha a primeira dobra, com uma chamada direta para assistir.'],
-      agenda: ['Próximos eventos', 'Já marque na agenda.', 'Consulte data, horário e leiloeira antes de abrir o evento.'],
-    };
-    const journeyButtons = root.querySelectorAll('[data-journey]');
-    const auctionVideo = root.querySelector('.hc-auction-video');
-    for (const button of journeyButtons) {
-      button.addEventListener('click', () => {
-        if (button.getAttribute('aria-pressed') === 'true') return;
-        for (const option of journeyButtons) option.setAttribute('aria-pressed', String(option === button));
-        const [label, title, copy] = journeys[button.dataset.journey];
-        const preview = root.querySelector('[data-journey-preview]');
-        preview.dataset.state = button.dataset.journey;
-        if (button.dataset.journey !== 'live') auctionVideo.pause();
-        root.querySelector('[data-journey-label]').textContent = label;
-        root.querySelector('[data-journey-title]').textContent = title;
-        root.querySelector('[data-journey-copy]').textContent = copy;
-        reveal(preview);
-      });
     }
     const form = root.querySelector('[data-brief-form]');
     const result = root.querySelector('[data-brief-result]');
@@ -452,7 +340,7 @@
       event.preventDefault();
       const responses = Array.from(new FormData(form), ([label, value]) => [label, value.trim()])
         .filter(([, value]) => value);
-      const subject = 'Briefing do redesign da home | TV El Campo';
+      const subject = 'Briefing do projeto | Agro em Dia';
       const body = responses.map(([label, value]) => label + '\r\n' + value).join('\r\n\r\n');
       mail.href = 'mailto:higorcesarlima@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
       copy.value = body;
@@ -465,3 +353,4 @@
 
 </body>
 </html>
+
