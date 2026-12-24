@@ -24,3 +24,10 @@ body:has(.case-rail, .case-hero, .case-chapters) main figure:has(img):not(:has(v
 
 /* Higor C logo: never the old orange PNG */
 .site-logo img,img[src*="higor-logo.png"]{content:url("higor-c-logo.svg?v=hc3")}
+
+/* Checklist audit hc4: mobile, CTA, media */
+html,body{overflow-x:clip;max-width:100%}
+img,video,iframe{max-width:100%}img{height:auto}
+.hc-whatsapp-cta{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:9999;background:#526DFF;color:#F2F2EE!important;padding:14px 20px;border-radius:999px;font:600 15px/1.1 system-ui,sans-serif;box-shadow:0 12px 36px #080A1066;border:1px solid #B99BFF66}
+.hc-whatsapp-cta:focus-visible{outline:3px solid #B99BFF;outline-offset:3px}
+@media(max-width:640px){.hc-whatsapp-cta{padding:13px 18px;font-size:14px}}
