@@ -21,3 +21,6 @@ body:has(.case-rail, .case-hero, .case-chapters) .import-gallery-stream { row-ga
 body:has(.case-rail, .case-hero, .case-chapters) main figure:has(img):not(:has(video,iframe)) > figcaption { display: none; }
 
 [data-project-slug="kebab-gourmet"] .home-grid-art img { object-fit: contain; background: #e6e6e6; }
+
+/* Higor C logo: never the old orange PNG */
+.site-logo img,img[src*="higor-logo.png"]{content:url("higor-c-logo.svg?v=hc3")}

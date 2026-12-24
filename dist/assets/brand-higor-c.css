@@ -32,3 +32,6 @@ a:focus-visible,button:focus-visible{outline-color:var(--cobalt)!important}
 .home-all-work .home-grid-art{border:1px solid #F2F2EE1f;border-radius:14px;overflow:hidden}
 .home-all-work .home-grid-project:hover .home-grid-art{border-color:#526DFF;box-shadow:0 18px 50px #526DFF33}
 @media (prefers-reduced-motion:reduce){.home-all-work .home-grid-toolbar button,.home-all-work .home-project-grid>article{opacity:1;animation:none!important}}
+
+/* Higor C logo: never the old orange PNG */
+.site-logo img,img[src*="higor-logo.png"]{content:url("higor-c-logo.svg?v=hc3")}
