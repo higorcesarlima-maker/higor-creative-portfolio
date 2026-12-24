@@ -19,22 +19,22 @@
   color: #fff;
   background: #131313b5;
 }
-#higor-real-home .hero-languages button[aria-pressed="true"] { border-color: #ff8c65; background: #502719; }
+#higor-real-home .hero-languages button[aria-pressed="true"] { border-color: #B99BFF; background: #11151D; }
 #higor-real-home .agenzo-actions a {
   --edge: #222;
   position: relative;
   isolation: isolate;
-  border: 1px solid #ff865d;
+  border: 1px solid #B99BFF;
   border-radius: 999px;
   background: var(--edge);
   color: #fff;
   overflow: hidden;
 }
 #higor-real-home .agenzo-actions .agenzo-contact {
-  --edge: #a32c0c;
+  --edge: #3D55E0;
   background: var(--edge);
   color: #fff;
-  border: 1px solid #ff865d;
+  border: 1px solid #B99BFF;
   padding-inline: 20px;
 }
 #higor-real-home .agenzo-actions a::before, #higor-real-home .agenzo-actions a::after {
@@ -45,7 +45,7 @@
 #higor-real-home .agenzo-actions a::before {
   inset: -140%;
   z-index: -2;
-  background: conic-gradient(from 0deg, transparent 0 73%, #ff7342 84%, #fff2db 90%, transparent 97%);
+  background: conic-gradient(from 0deg, transparent 0 73%, #526DFF 84%, #fff2db 90%, transparent 97%);
   animation: hero-neon 5s linear infinite;
 }
 #higor-real-home .agenzo-actions a::after { inset: 2px; z-index: -1; border-radius: inherit; background: var(--edge); }
@@ -85,7 +85,7 @@
 .project-brief [hidden] { display: none !important; }
 .project-brief h3 { font-size: clamp(32px, 4vw, 66px); line-height: 1; letter-spacing: -.06em; margin: 12px 0; }
 .project-brief p { color: #d5d3d0; margin: 0 0 12px; }
-.project-brief progress { width: min(210px, 100%); accent-color: #ff8057; }
+.project-brief progress { width: min(210px, 100%); accent-color: #B99BFF; }
 .project-brief .brief-step-count { font-size: 12px; }
 .brief-form fieldset { margin: 0; min-inline-size: 0; padding: 0; border: 0; }
 .brief-form legend { font-size: clamp(20px, 2.5vw, 31px); font-weight: 650; margin-bottom: 20px; }
@@ -102,7 +102,7 @@
   color: #fff;
   background: #212121;
 }
-.brief-choices input:checked + span, .brief-actions button:not([data-brief-back]) { background: #ffa183; color: #20100c; border-color: #ffa183; font-weight: 650; }
+.brief-choices input:checked + span, .brief-actions button:not([data-brief-back]) { background: #CDB4FF; color: #080A10; border-color: #CDB4FF; font-weight: 650; }
 .brief-choices input:focus-visible + span, .brief-actions button:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
 .brief-form textarea { display: block; width: 100%; margin-top: 7px; padding: 12px; border: 1px solid #ffffff65; border-radius: 10px; background: #101010; color: white; font: inherit; resize: vertical; }
 .brief-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
@@ -116,7 +116,7 @@
 #higor-real-home .track-print-link { margin-top: 25px; }
 #higor-real-home .track-print-link a { display: inline-flex; gap: 10px; border: 1px solid currentColor; border-radius: 999px; padding: 10px 16px; }
 #higor-real-home [data-orbit-play] { white-space: nowrap; }
-#higor-real-home .behind-deliverables { margin-top: 12px; color: #f9aa8b; font-size: 12px; font-weight: 650; }
+#higor-real-home .behind-deliverables { margin-top: 12px; color: #CDB4FF; font-size: 12px; font-weight: 650; }
 #higor-real-home.is-scrolled .site-header { background: rgba(12,12,14,.81); }
 
 #higor-real-home [data-project-slug="kebab-gourmet"] .home-grid-art { border: 0; border-radius: 0; }

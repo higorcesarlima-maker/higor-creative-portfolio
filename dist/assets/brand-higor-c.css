@@ -14,3 +14,21 @@ a:focus-visible,button:focus-visible{outline-color:var(--cobalt)!important}
 .floating-whatsapp{background:var(--cobalt)!important;color:var(--obsidian)!important}
 .cta a{border-color:var(--cobalt)!important}.cta a:hover{background:var(--cobalt);color:var(--obsidian)}
 @media(max-width:640px){.site-logo img{width:140px!important}}
+
+/* Higor C palette enforcement — no orange */
+:root{--orange:#526DFF;--brand-orange:#526DFF;--v10-orange:#526DFF;--interactive-orange:#526DFF;--brand-clay:#79A4D8;--v10-clay:#79A4D8;--brand-brown:#222833;--brand-green:#79A4D8;--v10-green:#79A4D8;--brand-mint:#B99BFF;--green:#79A4D8;--site-accent:#526DFF}
+::selection{background:#526DFF;color:#F2F2EE}
+#higor-real-home #career{background:linear-gradient(135deg,#526DFF,#79A4D8 55%,#B99BFF)!important;color:#080A10}
+#higor-real-home .agenzo-work{background:#526DFF!important;border-color:#526DFF!important;color:#F2F2EE!important}
+.home-grid-toolbar button[aria-pressed=true],#higor-real-home .behind-tabs button[aria-pressed=true]{background:#526DFF!important;border-color:#526DFF!important;color:#F2F2EE!important}
+.home-grid-heading h2 span,.method-intro .orange-word{color:#B99BFF!important}
+/* More projects — entrance animation, categories first */
+@keyframes hc-rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes hc-pop{from{opacity:0;transform:translateY(14px) scale(.96)}to{opacity:1;transform:none}}
+.home-all-work .home-grid-toolbar button{opacity:0}
+.home-all-work.hc-inview .home-grid-toolbar button{animation:hc-pop .55s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(var(--hc-i,0)*70ms)}
+.home-all-work .home-project-grid>article{opacity:0}
+.home-all-work.hc-inview .home-project-grid>article{animation:hc-rise .7s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(180ms + var(--hc-i,0)*90ms)}
+.home-all-work .home-grid-art{border:1px solid #F2F2EE1f;border-radius:14px;overflow:hidden}
+.home-all-work .home-grid-project:hover .home-grid-art{border-color:#526DFF;box-shadow:0 18px 50px #526DFF33}
+@media (prefers-reduced-motion:reduce){.home-all-work .home-grid-toolbar button,.home-all-work .home-project-grid>article{opacity:1;animation:none!important}}
